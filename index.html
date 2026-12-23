@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Healthcare</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4faff;
+            color: #243447;
+        }
+
+        /* Navigation Bar */
+        header {
+            background-color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .logo {
+            color: #168acb;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #34495e;
+            margin-left: 22px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #168acb;
+        }
+
+        /* Home Section */
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 8%;
+            background: #e3f4ff;
+            gap: 30px;
+        }
+
+        .home-text {
+            max-width: 550px;
+        }
+
+        .home h1 {
+            font-size: 42px;
+            color: #087bb8;
+            margin-bottom: 20px;
+        }
+
+        .home p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .home img {
+            width: 43%;
+            border-radius: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #168acb;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #08669d;
+        }
+
+        /* Common Sections */
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        h2 {
+            color: #087bb8;
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.7;
+            font-size: 16px;
+        }
+
+        /* Services */
+        .services {
+            background: white;
+        }
+
+        .service-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #f0f9ff;
+            width: 220px;
+            padding: 28px 18px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+        }
+
+        .card .emoji {
+            font-size: 40px;
+        }
+
+        .card h3 {
+            color: #087bb8;
+            margin: 15px 0;
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        /* Health Tips */
+        .tips {
+            background: #e3f4ff;
+        }
+
+        .tips ul {
+            display: inline-block;
+            text-align: left;
+            line-height: 2.3;
+            margin-top: 15px;
+            font-size: 17px;
+        }
+
+        /* Appointment */
+        .appointment {
+            background: white;
+        }
+
+        form {
+            max-width: 500px;
+            margin: 25px auto 0;
+            text-align: left;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #b7d9ee;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            background: #168acb;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #08669d;
+        }
+
+        /* Contact */
+        .contact {
+            background: #e3f4ff;
+        }
+
+        footer {
+            background: #087bb8;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Mobile View */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 18px;
+            }
+
+            nav {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+            }
+
+            .home {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+
+            .home img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">🏥 Smart Healthcare</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#tips">Health Tips</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <div class="home" id="home">
+        <div class="home-text">
+            <h1>Your Health, Our Priority</h1>
+
+            <p>
+                Welcome to Smart Healthcare!
+                We provide information about healthcare
+                services, medical support and healthy living.
+                Stay healthy and take care of yourself.
+            </p>
+
+            <a href="#appointment" class="btn">
+                Book an Appointment
+            </a>
+        </div>
+
+        <img
+        src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800"
+        alt="Healthcare professionals">
+    </div>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Us</h2>
+
+        <p class="description">
+            Smart Healthcare is a healthcare information
+            website designed to make health information
+            easy to access. Our aim is to spread health
+            awareness and help people understand the
+            importance of medical care and healthy living.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <h2>Our Healthcare Services</h2>
+
+        <div class="service-container">
+
+            <div class="card">
+                <div class="emoji">🩺</div>
+                <h3>Health Checkup</h3>
+                <p>Regular health checkups help maintain
+                good health.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">👨‍⚕️</div>
+                <h3>Online Consultation</h3>
+                <p>Get access to healthcare guidance
+                from professionals.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🚑</div>
+                <h3>Emergency Care</h3>
+                <p>Know the importance of emergency
+                medical services.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">💊</div>
+                <h3>Medical Support</h3>
+                <p>Learn about medicines and basic
+                healthcare awareness.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Health Tips -->
+    <section class="tips" id="tips">
+        <h2>Healthy Living Tips</h2>
+
+        <ul>
+            <li>Drink enough water every day.</li>
+            <li>Eat fresh fruits and vegetables.</li>
+            <li>Exercise regularly.</li>
+            <li>Get sufficient sleep.</li>
+            <li>Maintain personal hygiene.</li>
+            <li>Visit a healthcare professional when needed.</li>
+        </ul>
+    </section>
+
+    <!-- Appointment -->
+    <section class="appointment" id="appointment">
+        <h2>Book an Appointment</h2>
+
+        <p class="description">
+            Fill in the details below to make a
+            sample appointment request.
+        </p>
+
+        <form action="#">
+            <input type="text"
+                   placeholder="Enter Your Name" required>
+
+            <input type="email"
+                   placeholder="Enter Your Email" required>
+
+            <input type="tel"
+                   placeholder="Enter Your Phone Number" required>
+
+            <select required>
+                <option value="">Select a Service</option>
+                <option>Health Checkup</option>
+                <option>Online Consultation</option>
+                <option>Medical Support</option>
+            </select>
+
+            <input type="date" required>
+
+            <textarea rows="4"
+                      placeholder="Your Message"></textarea>
+
+            <button type="submit">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: smarthealthcare@example.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>Address: Bangalore, Karnataka, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Smart Healthcare | All Rights Reserved</p>
+        <p>Your Health, Our Priority 💙</p>
+    </footer>
+
+</body>
+</html>
+<form onsubmit="sendWhatsApp(event)">
+    <input type="text" id="name"
+           placeholder="Enter Your Name" required>
+
+    <input type="tel" id="phone"
+           placeholder="Enter Your Phone Number" required>
+
+    <input type="date" id="date" required>
+
+    <select id="service" required>
+        <option value="">Select a Service</option>
+        <option>Health Checkup</option>
+        <option>Online Consultation</option>
+        <option>Medical Support</option>
+    </select>
+
+    <button type="submit">Book Appointment</button>
+</form>
+
+<script>
+function sendWhatsApp(event) {
+    event.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let date = document.getElementById("date").value;
+    let service = document.getElementById("service").value;
+
+    let message =
+        "New Appointment Request\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Date: " + date + "\n" +
+        "Service: " + service;
+
+    let myNumber = "91XXXXXXXXXX";
+
+    let url = "https://wa.me/" + myNumber +
+              "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+</script>
